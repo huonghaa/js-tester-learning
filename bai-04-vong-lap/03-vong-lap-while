@@ -1,0 +1,37 @@
+//lặp cho tới đạt điều kiện thì dừng.
+//ko có điểm xuất phát, ko điểm dừng, và ko có bước nhảy.
+//hạn chế vòng lặp for khi áp dụng automation, cần phải kiểm soát lượng data lấy lên.
+
+// Gọi điện: chưa ai nghe máy thì gọi lại, nhiều nhất 3 lần
+const maxCalls = 3;
+let callCount = 0;
+let isAnswered = true; //cờ để đánh dấu.
+
+while (!isAnswered && callCount < maxCalls) { //vòng lặp ko biết trước đc số vòng lặp, ko có xuất phát và điểm dừng
+                                              //dừng khi đạt điều kiện
+                                              //!isAnswerd là true
+  callCount++;
+  console.log(`Gọi lần ${callCount}: không ai nghe máy`);
+}
+console.log(`Dừng sau ${callCount} lần gọi`);
+
+//tăng biến đếm
+
+while (callCount < maxCalls) { //điều kiện để tiếp tục
+    if(isAnswered == true) { //điều kiện để dừng (theo như mong muốn)
+        console.log(`đã có người nghe máy, dừng gọi`);
+        break;
+    } else {
+        callCount++;
+        console.log(`gọi lần ${callCount}: không ai nghe máy`);
+    }
+}
+
+//format của vòng lặp while, if else, break continue.??
+
+//vòng lặp vô tận
+let count = 1
+while (count <= 5){
+    console.log(count);
+}
+

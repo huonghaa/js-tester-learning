@@ -1,0 +1,10 @@
+//1.lệnh cài package.json?
+//npm init -y
+
+//2.tại sao phải cài package.json?
+
+//3.nơi đặt package.json?
+//bên trong thư mục source
+
+//chuyển đổi ngôn ngữ lập trình thành ngôn ngữ máy tính.
+ 
